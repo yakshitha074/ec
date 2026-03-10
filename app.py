@@ -197,7 +197,8 @@ if prompt:
     st.session_state.chat.append({
         "role": "assistant",
         "content": reply
-    })import streamlit as st
+    })
+import streamlit as st
 import os
 from groq import Groq
 from dotenv import load_dotenv
